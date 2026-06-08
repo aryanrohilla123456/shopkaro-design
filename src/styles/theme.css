@@ -1,0 +1,222 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #FFF9F5;
+  --foreground: #0F0E17;
+  --card: #FFFFFF;
+  --card-foreground: #0F0E17;
+  --popover: #FFFFFF;
+  --popover-foreground: #0F0E17;
+  --primary: #FF6B35;
+  --primary-foreground: #FFFFFF;
+  --secondary: #00B712;
+  --secondary-foreground: #FFFFFF;
+  --muted: #FFEDE0;
+  --muted-foreground: #7B7A8E;
+  --accent: #1976D2;
+  --accent-foreground: #FFFFFF;
+  --destructive: #FF3B30;
+  --destructive-foreground: #FFFFFF;
+  --border: #FFE0CC;
+  --input: transparent;
+  --input-background: #F0EFFE;
+  --switch-background: #D6D4F0;
+  --font-weight-medium: 600;
+  --font-weight-normal: 400;
+  --ring: #5B4CDB;
+  --chart-1: #5B4CDB;
+  --chart-2: #00C2A0;
+  --chart-3: #FF5A5F;
+  --chart-4: #FF9F43;
+  --chart-5: #54A0FF;
+  --radius: 1.125rem;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #0F0E17;
+  --sidebar-primary: #5B4CDB;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F5F4FF;
+  --sidebar-accent-foreground: #0F0E17;
+  --sidebar-border: #E4E2F8;
+  --sidebar-ring: #5B4CDB;
+
+  /* Premium ShopKaro design tokens */
+  --sk-orange: #FF6B35;
+  --sk-orange-light: #F7931E;
+  --sk-orange-dark: #E64A19;
+  --sk-green: #00B712;
+  --sk-blue: #1976D2;
+  --sk-gold: #FFB300;
+  --sk-navy: #0F0E17;
+  --sk-surface: #FFFFFF;
+  --sk-surface-2: #FFF9F5;
+  --sk-surface-3: #FFEDE0;
+
+  --gradient-primary: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%);
+  --gradient-deep: linear-gradient(160deg, #FF6B35 0%, #F7931E 50%, #FFA500 100%);
+  --gradient-teal: linear-gradient(135deg, #00B712 0%, #00E676 100%);
+  --gradient-coral: linear-gradient(135deg, #FF5A5F 0%, #FF8B8B 100%);
+  --gradient-gold: linear-gradient(135deg, #FFB300 0%, #FFD54F 100%);
+  --gradient-card: linear-gradient(180deg, rgba(255,107,53,0.04) 0%, rgba(255,107,53,0) 100%);
+  --gradient-hero: linear-gradient(135deg, #FF6B35 0%, #F7931E 40%, #FFA500 70%, #FFD54F 100%);
+
+  --shadow-xs: 0 1px 3px rgba(255, 107, 53, 0.06);
+  --shadow-sm: 0 2px 8px rgba(255, 107, 53, 0.08);
+  --shadow-md: 0 4px 20px rgba(255, 107, 53, 0.12);
+  --shadow-lg: 0 8px 32px rgba(255, 107, 53, 0.16);
+  --shadow-xl: 0 16px 56px rgba(255, 107, 53, 0.22);
+  --shadow-card: 0 2px 16px rgba(255, 107, 53, 0.1);
+}
+
+.dark {
+  --background: #0A0917;
+  --foreground: #F0EFFE;
+  --card: #13112B;
+  --card-foreground: #F0EFFE;
+  --popover: #13112B;
+  --popover-foreground: #F0EFFE;
+  --primary: #7C6EF5;
+  --primary-foreground: #FFFFFF;
+  --secondary: #00C2A0;
+  --secondary-foreground: #0A0917;
+  --muted: #1E1A3D;
+  --muted-foreground: #9490B4;
+  --accent: #FF5A5F;
+  --accent-foreground: #FFFFFF;
+  --destructive: #FF453A;
+  --destructive-foreground: #FFFFFF;
+  --border: #2A2650;
+  --input: #1E1A3D;
+  --input-background: #1E1A3D;
+  --switch-background: #2A2650;
+  --ring: #7C6EF5;
+  --font-weight-medium: 600;
+  --font-weight-normal: 400;
+  --chart-1: #7C6EF5;
+  --chart-2: #00C2A0;
+  --chart-3: #FF5A5F;
+  --chart-4: #FF9F43;
+  --chart-5: #54A0FF;
+  --sidebar: #13112B;
+  --sidebar-foreground: #F0EFFE;
+  --sidebar-primary: #7C6EF5;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #1E1A3D;
+  --sidebar-accent-foreground: #F0EFFE;
+  --sidebar-border: #2A2650;
+  --sidebar-ring: #7C6EF5;
+
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.4);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+
+  /* Smooth scrolling and hidden scrollbars */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
